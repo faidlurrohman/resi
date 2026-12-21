@@ -6,7 +6,7 @@ const app = new Hono();
 app.use(
   "*",
   cors({
-    origin: ["https://primatrans.id", "http://localhost:3000"],
+    origin: ["https://tms.primatrans.id", "http://localhost:3000"],
     allowMethods: ["GET", "OPTIONS"],
   }),
 );
