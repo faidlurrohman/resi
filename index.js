@@ -22,7 +22,7 @@ app.get("/resi/:courier/:number", async (c) => {
   const validCouriers = [
     "JET",
     "TIKI",
-    "LION",
+    "LIONPARCEL",
     "JNE",
     "POS",
     "SICEPAT",
